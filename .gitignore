@@ -1,0 +1,81 @@
+
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+__MACOSX/
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*$py.class
+.python-version
+.venv/
+.venv*/
+venv/
+env/
+__pypackages__/
+pip-wheel-metadata/
+
+# Packaging / Builds
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Testing / Lint / Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Env & Secrets (keep example only)
+.env
+.env.*
+.envrc
+!.env.example
+
+# Project Data (keep folder via .gitkeep)
+audio/*
+!audio/.gitkeep
+outputs/*
+!outputs/.gitkeep
+models/*
+!models/.gitkeep
+
+# Caches / Artifacts
+.cache/
+cache/
+.gradio/
+gradio_cached_examples/
+.huggingface/
+.pyannote/
+lightning_logs/
+wandb/
+mlruns/
+runs/
+
+# Vector / Model Artifacts (if any)
+*.faiss
+*.index
+*.npy
+*.npz
+*.pkl
+*.pt
+*.bin
+*.onnx
+*.safetensors
+
+# Allow tiny versioned eval files
+!eval_pairs.jsonl
+!notebooks/*.jsonl
